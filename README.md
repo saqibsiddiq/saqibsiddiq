@@ -1,4 +1,4 @@
-## hi, it's Saqib
+## hi, it's saqib
 
 ### about me 🤴🏻:
 
