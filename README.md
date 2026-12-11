@@ -35,6 +35,6 @@ A few open-source projects built around this mindset:
 
 Always happy to talk about local-first software, systems engineering, or product design:
 * **GitHub:** [@saqibsiddiq](https://github.com/saqibsiddiq)
-* **Email:** [your.email@domain.com](mailto:your.email@domain.com)
-* **LinkedIn:** [/in/your-username](https://linkedin.com/in/your-username)
+* **Email:** [your.sddqsaqib@gmail.com](mailto:your.email@domain.com)
+* **LinkedIn:** [Saqibahmed Siddique](https://www.linkedin.com/in/saqibahmed-siddique-379097454/)
     
