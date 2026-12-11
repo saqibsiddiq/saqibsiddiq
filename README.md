@@ -8,8 +8,8 @@ Too much software today defaults to heavy cloud dependencies, unnecessary accoun
 
 ### 🧭 What Drives How I Build
 
-* **User-owned data:** Files, workflows, and personal history should live with the user—not locked inside someone else's server.
-* **Respecting local hardware:** Modern phones and laptops have serious compute. I enjoy pushing what's possible on-device—whether that's direct peer-to-peer transfers or running AI models locally without cloud latency.
+* **User-owned data:** Files, workflows, and personal history should live with the user, not locked inside someone else's server.
+* **Respecting local hardware:** Modern phones and laptops have serious compute. I enjoy pushing what's possible on-device, whether that's direct peer-to-peer transfers or running AI models locally without cloud latency.
 * **Complexity belongs under the hood:** Distributed networking, cryptography, and inference pipelines are messy. The user shouldn't have to feel any of that to get something done.
 * **End-to-end ownership:** From low-level systems plumbing to the final interface, I care about building complete tools that hold up in the real world.
 
