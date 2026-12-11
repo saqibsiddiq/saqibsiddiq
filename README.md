@@ -24,7 +24,7 @@ Too much software today defaults to heavy cloud dependencies, unnecessary accoun
 
 ### 📦 Selected Work
 
-A few open-source projects built around this mindset:
+A few projects built around this mindset:
 * **[QurbSpace](https://github.com/saqibsiddiq/qurbspace)** — End-to-end encrypted, peer-to-peer file sync and remote device access without cloud intermediaries.
 * **[Chesy](https://github.com/saqibsiddiq/chess.qurb)** — Fully offline chess analysis pairing local Stockfish with an on-device language model.
 * **[QurbPay](https://github.com/saqibsiddiq)** — Lightweight, reliability-first payment workflows.
@@ -34,7 +34,8 @@ A few open-source projects built around this mindset:
 ### 💬 Connect
 
 Always happy to talk about local-first software, systems engineering, or product design:
-* **GitHub:** [@saqibsiddiq](https://github.com/saqibsiddiq)
-* **Email:** [your.sddqsaqib@gmail.com](mailto:your.email@domain.com)
+* **Email:** [sddqsaqib@gmail.com](mailto:sddqsaqib@gmail.com)
 * **LinkedIn:** [Saqibahmed Siddique](https://www.linkedin.com/in/saqibahmed-siddique-379097454/)
+* **X (Twitter):** [@SaqibTheFirst](https://x.com/SaqibTheFirst)
+* **GitHub:** [@saqibsiddiq](https://github.com/saqibsiddiq)
     
